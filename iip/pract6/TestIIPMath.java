@@ -43,8 +43,9 @@ public class TestIIPMath {
         // Calcular el incremento en cada paso de x (delta)
         double delta = (xMax - xMin) / Graph2D.INI_WIDTH; 
         
-        /*  COMPLETAR: */
         // Recorrer cada punto en x, calcular f(x) y dibujar (x, f(x))
-        
+        for (double x = xMin; x <= xMax; x = x + delta) {
+            double y = IIPMath.sin(x); gd.drawPoint(x, y, Color.BLUE, 2);
+        }
     }
 }

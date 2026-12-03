@@ -1,5 +1,5 @@
 #BlueJ class context
-#Thu Dec 03 10:01:08 CET 2026
+#Thu Dec 03 10:08:11 CET 2026
 comment0.target=TestIIPMath
 comment0.text=\r\n Clase TestIIPMath\: clase que permite comparar el valor devuelto por IIPMath.sin(x) \r\n con el proporcionado por Math.sin(x) de Java. Tambi\u00E9n permite representar gr\u00E1ficamente \r\n IIPMath.sin(x), usando la libreria Graph2D.\r\n \r\n @author IIP \r\n @version Curso 2026/27\r\n
 comment1.target=TestIIPMath()

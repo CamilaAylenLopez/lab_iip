@@ -14,6 +14,8 @@ public class IIPMath {
      *  Precondición: x en radianes, 0 < epsilon.
      */
     public static double sin(double x, double epsilon) {
+        x = reducFirstCirc(x);
+        
         int k = 0;           // índice del último término calculado
         double term = x;     // último término calculado     
         double sumTerm = x;  // suma de los términos calculados

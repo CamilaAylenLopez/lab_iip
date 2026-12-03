@@ -1,5 +1,5 @@
 #BlueJ class context
-#Thu Dec 03 10:01:10 CET 2026
+#Thu Dec 03 10:05:16 CET 2026
 comment0.target=IIPMath
 comment0.text=\r\n Clase IIPMath\: clase de utilidades que implementa algunas operaciones \r\n matem\u00E1ticas\: IIPMath.sin(double).\r\n \r\n @author IIP \r\n @version Curso 2026/27\r\n
 comment1.target=IIPMath()
