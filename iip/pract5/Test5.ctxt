@@ -1,5 +1,5 @@
 #BlueJ class context
-#Fri Nov 13 12:43:50 CET 2026
+#Fri Nov 13 12:59:40 CET 2026
 comment0.target=Test5
 comment0.text=\r\n Clase {@code Test5}\: permite probar parte de la funcionalidad \r\n de la clase {@link DateTime}, en cuyo main se deben realizar \r\n las siguientes acciones\:<br>\r\n a. Solicitar al usuario que introduzca desde teclado los valores \r\n    de horas, minutos, d\u00EDa, mes y anyo.\r\n b. Si los datos no corresponden a un instante y una fecha correctos, \r\n    mostrar un mensaje por pantalla.\r\n c. Si lo son\:\r\n    - Crear un DateTime dT con estos datos.\r\n    - Crear un DateTime now con la fecha y el instante UTC actuales.\r\n    - Comparar dT y now.\r\n    - Mostrar por pantalla si dT es anterior, posterior o igual a now.\r\n    \r\n @author IIP \r\n @version Curso 2026-27\r\n
 comment1.target=Test5()

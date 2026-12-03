@@ -1,0 +1,10 @@
+#BlueJ class context
+#Thu Dec 03 10:01:08 CET 2026
+comment0.target=TestIIPMath
+comment0.text=\r\n Clase TestIIPMath\: clase que permite comparar el valor devuelto por IIPMath.sin(x) \r\n con el proporcionado por Math.sin(x) de Java. Tambi\u00E9n permite representar gr\u00E1ficamente \r\n IIPMath.sin(x), usando la libreria Graph2D.\r\n \r\n @author IIP \r\n @version Curso 2026/27\r\n
+comment1.target=TestIIPMath()
+comment2.target=void table()
+comment2.text=\ Escribe en la salida est\u00E1ndar, l\u00EDnea a l\u00EDnea, los valores de\r\n  Math.sin(x) e IIPMath.sin(x), para x desde 0 a 20 radianes.\r\n  Muestra la diferencia en valor absoluto entre estos valores.\r\n
+comment3.target=void graph()
+comment3.text=Obtiene el gr\u00E1fico de la funci\u00F3n IIPMath.sin(x) en el intervalo [-20, 20].
+numComments=4

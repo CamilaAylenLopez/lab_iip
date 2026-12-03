@@ -1,0 +1,15 @@
+#BlueJ class context
+#Thu Dec 03 10:01:10 CET 2026
+comment0.target=IIPMath
+comment0.text=\r\n Clase IIPMath\: clase de utilidades que implementa algunas operaciones \r\n matem\u00E1ticas\: IIPMath.sin(double).\r\n \r\n @author IIP \r\n @version Curso 2026/27\r\n
+comment1.target=IIPMath()
+comment2.params=x epsilon
+comment2.target=double sin(double, double)
+comment2.text=\ Devuelve el seno del \u00E1ngulo x, con un error m\u00E1ximo epsilon.\r\n  Precondici\u00F3n\: x en radianes, 0 < epsilon.\r\n
+comment3.params=x
+comment3.target=double sin(double)
+comment3.text=\ Devuelve el seno del \u00E1ngulo x, con un error m\u00E1ximo 1e-15.\r\n  Precondici\u00F3n\: x en radianes.\r\n
+comment4.params=x
+comment4.target=double reducFirstCirc(double)
+comment4.text=\ Devuelve la reducci\u00F3n del \u00E1ngulo x a la primera circunferencia.\r\n  Precondici\u00F3n\: x en radianes.\r\n
+numComments=5
