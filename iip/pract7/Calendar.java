@@ -90,8 +90,18 @@ public class Calendar {
      *  @return int, la posición del evento en el array o -1 si no está. 
      */
     private int searchTitle(String title) {
-        /* COMPLETAR */
-        return -1;  
+        int res = -1;
+        int i = 0;
+        while(i < numEvents && res == -1){
+            if(title.equals(this.program[i].getTitle())){
+                res = i;
+            }
+            else{
+                i++;
+            }
+        }
+        
+        return res;  
     }
            
     /** Elimina del calendario el evento de título dado, si existe, y devuelve true. 
@@ -100,8 +110,21 @@ public class Calendar {
      *  @return boolean, true si se elimina y false en caso contrario.
      */
     public boolean delete(String title) {
-        /* COMPLETAR */ 
-        return true;
+        boolean eliminado = true;
+        int pos = searchTitle(title);
+        if(pos == -1){
+            eliminado = false;
+        }else{
+            numPerType[this.program[pos].getType()]--;
+            this.program[pos] = null;
+            numEvents--;
+            for(int i = pos; i < numEvents; i++){
+                this.program[i] = null;
+                this.program[i] = this.program[i + 1];
+            }
+            this.program[numEvents] = null;
+        }
+        return eliminado;
     }
     
     /** Devuelve el evento con mayor número de entradas a la venta del calendario. 
@@ -109,8 +132,13 @@ public class Calendar {
      *  @return Event, el evento.
      */
     public Event getTopEvent() {
-        /* COMPLETAR */
-        return null;
+        Event evento = program[0];
+        for(int i = 1; i < numEvents; i++){
+            if(program[i].getTicketsOnSale() > evento.getTicketsOnSale()){
+                evento = program[i];
+            }
+        }
+        return evento;
     }
     
     /** Devuelve un array con todos los eventos de tipo type del calendario, siendo 1 <= type <= 3. 
@@ -120,8 +148,17 @@ public class Calendar {
      *  @return Event[], el array.
      */
     public Event[] filterByType(int type) {
-        /* COMPLETAR */
-        return null;
+        Event[] eventos = new Event[numPerType[type]];
+        int pos = 0;
+        if(type >= 1 && type <= 3){
+            for(int i = 0; i < numEvents && pos < eventos.length; i++){
+                if(program[i].getType() == type){
+                    eventos[pos] = program[i];
+                    pos++;
+                }
+            }
+        }
+        return eventos;
     }
     
 }
