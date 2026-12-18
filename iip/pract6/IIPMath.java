@@ -33,9 +33,7 @@ public class IIPMath {
      *  Precondición: x en radianes.
      */
     public static double sin(double x) {
-        double sin = 0;
-        sin = sin(x, 1e-15);
-        return sin;
+        return sin(x, 1e-15);
     }
     
     /** Devuelve la reducción del ángulo x a la primera circunferencia.

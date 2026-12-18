@@ -1,0 +1,31 @@
+#BlueJ class context
+#Fri Dec 11 15:42:08 CET 2026
+comment0.target=Calendar
+comment0.text=\r\n Clase Calendar\: clase tipo de datos que representa el calendario \r\n de un lugar donde se celebran eventos.\r\n\r\n @author IIP - Pr\u00E1ctica 7\r\n @version Curso 2026/27\r\n
+comment1.target=Calendar()
+comment1.text=Crea un Calendar vac\u00EDo (sin eventos de ning\u00FAn tipo).
+comment10.params=type
+comment10.target=Event[] filterByType(int)
+comment10.text=\ Devuelve un array con todos los eventos de tipo type del calendario, siendo 1 <\= type <\= 3. \r\n  El tama\u00F1o del array devuelto ha de ser igual al n\u00FAmero de eventos de tipo type, \r\n  siendo 0 si no hay ning\u00FAn evento de dicho tipo.\r\n  @param type int, el tipo. Precondici\u00F3n\: 1 <\= type <\= 3.\r\n  @return Event[], el array.\r\n
+comment2.target=int getNumEvents()
+comment2.text=\ Devuelve el n\u00FAmero actual de eventos.\r\n  @return int, el n\u00FAmero de eventos.\r\n
+comment3.params=type
+comment3.target=int getNumType(int)
+comment3.text=\ Devuelve el n\u00FAmero de eventos de un tipo type dado, siendo 1 <\= type <\= 3.\r\n  @param type int, el tipo. Precondici\u00F3n\: 1 <\= type <\= 3.\r\n  @return int, el n\u00FAmero de eventos de tipo type.\r\n
+comment4.target=java.lang.String toString()
+comment4.text=\ Devuelve la representaci\u00F3n como String de todos los eventos del calendario.\r\n  @return String.\r\n
+comment5.params=e
+comment5.target=boolean overlaps(Event)
+comment5.text=\ Devuelve true si un Event e dado se solapa con cualquier otro Event \r\n  del calendario. En caso contrario, devuelve false.\r\n  @param e Event, el evento.\r\n  @return boolean, true si e se solapa y false en caso contrario.\r\n
+comment6.params=e
+comment6.target=boolean add(Event)
+comment6.text=\ Dado un Event e, si cabe y no se solapa con ning\u00FAn otro del calendario, lo a\u00F1ade en orden cronol\u00F3gico, \r\n  y devuelve true. Si no cabe o hay solapamiento, no lo a\u00F1ade y devuelve false.\r\n  @param e Event, evento a a\u00F1adir.  \r\n  @return boolean, true si se a\u00F1ade y false en caso contrario.\r\n
+comment7.params=title
+comment7.target=int searchTitle(java.lang.String)
+comment7.text=\ Devuelve la posici\u00F3n que ocupa en el array program un evento de t\u00EDtulo dado \r\n  o -1 si no existe.\r\n  @param title String, el t\u00EDtulo.\r\n  @return int, la posici\u00F3n del evento en el array o -1 si no est\u00E1. \r\n
+comment8.params=title
+comment8.target=boolean delete(java.lang.String)
+comment8.text=\ Elimina del calendario el evento de t\u00EDtulo dado, si existe, y devuelve true. \r\n  Si no existe, no elimina nada y devuelve false.\r\n  @param title String, el t\u00EDtulo.\r\n  @return boolean, true si se elimina y false en caso contrario.\r\n
+comment9.target=Event getTopEvent()
+comment9.text=\ Devuelve el evento con mayor n\u00FAmero de entradas a la venta del calendario. \r\n  Precondici\u00F3n\: al menos un evento. \r\n  @return Event, el evento.\r\n
+numComments=11

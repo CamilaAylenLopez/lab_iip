@@ -1,0 +1,32 @@
+#BlueJ class context
+#Fri Dec 11 15:42:13 CET 2026
+comment0.target=Test7
+comment0.text=\r\n Clase Test7\: clase programa que prueba las funcionalidades de las clases Event y Calendar.\r\n \r\n @author IIP - Pr\u00E1ctica 7\r\n @version Curso 2026/27 \r\n
+comment1.target=Test7()
+comment10.params=c kbd
+comment10.target=void showEventType(Calendar, java.util.Scanner)
+comment10.text=\r\n M\u00E9todo que muestra los eventos de un tipo determinado del calendario dado.\r\n @param c Calendar, el calendario.\r\n @param kdb Scanner, la entrada est\u00E1ndar (el teclado).\r\n
+comment2.params=args
+comment2.target=void main(java.lang.String[])
+comment3.params=t
+comment3.target=int menu(java.util.Scanner)
+comment3.text=\r\n Muestra por pantalla un men\u00FA con las operaciones que\r\n se pueden realizar en un calendario.\r\n @param t Scanner, la entrada est\u00E1ndar (el teclado).\r\n @return int, la opci\u00F3n elegida.\r\n
+comment4.params=t
+comment4.target=int typeMenu(java.util.Scanner)
+comment4.text=\r\n Muestra por pantalla un men\u00FA con los tipos de eventos \r\n que se pueden encontrar en un calendario.\r\n @param t Scanner, la entrada est\u00E1ndar (el teclado).\r\n @return int, la opci\u00F3n elegida.\r\n
+comment5.params=type
+comment5.target=java.lang.String getStringType(int)
+comment5.text=\ M\u00E9todo que devuelve un String representando el tipo de evento type dado, siendo 1 <\= type <\= 3.\r\n  @param type int, el tipo. Precondici\u00F3n\: 1 <\= type <\= 3.\r\n  @return String, el tipo de evento\: congress, show o exhibition.\r\n
+comment6.params=c kbd
+comment6.target=void addEvent(Calendar, java.util.Scanner)
+comment6.text=\r\n M\u00E9todo que a\u00F1ade un evento al calendario dado.\r\n @param c Calendar, el calendario.\r\n @param kdb Scanner, la entrada est\u00E1ndar (el teclado).\r\n
+comment7.params=c kbd
+comment7.target=void deleteEvent(Calendar, java.util.Scanner)
+comment7.text=\r\n M\u00E9todo que elimina un evento del calendario dado.\r\n @param c Calendar, el calendario.\r\n @param kdb Scanner, la entrada est\u00E1ndar (el teclado).\r\n
+comment8.params=c kbd
+comment8.target=void showAllEvents(Calendar, java.util.Scanner)
+comment8.text=\r\n M\u00E9todo que muestra todos los eventos del calendario dado.\r\n @param c Calendar, el calendario.\r\n @param kdb Scanner, la entrada est\u00E1ndar (el teclado).\r\n
+comment9.params=c kbd
+comment9.target=void showTopEvent(Calendar, java.util.Scanner)
+comment9.text=\r\n M\u00E9todo que muestra el evento m\u00E1s largo de un calendario dado.\r\n @param c Calendar, el calendario.\r\n @param kdb Scanner, la entrada est\u00E1ndar (el teclado).\r\n
+numComments=11
